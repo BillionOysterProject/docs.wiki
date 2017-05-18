@@ -6,4 +6,4 @@ The [BOP Digital Platform](https://platform.bop.nyc) is the online dashboard for
 
 Interested in participating?  Sign up...
 
-Ready to get started?  Click here to visit our User Guide.
+Ready to get started?  Click here to visit our [User Guide](https://github.com/BillionOysterProject/docs/wiki/User-Guide).
