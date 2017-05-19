@@ -54,7 +54,13 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/b24aba1e22cbcfa45aec7bd9a18d641ca431fb2d/images/add-import-members-start.png)
   
+2. To add members individually, click the "Add members" button to pull up the "Add a team member" form.  Fill it out and hit "Send invite."
 
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-add-member.png)
+
+3. Your team member will receive this message in their inbox inviting them to log in:
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-member-email.png)
 
 
 to vew curriculum...
