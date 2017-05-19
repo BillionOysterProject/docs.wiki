@@ -18,7 +18,7 @@ On an expedition, a class or citizen scientist conducts five protocols at their 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/194f81367209b861127b1dd9006197331c844f48/images/expedition-form.png)
 
 * **Expedition name.**  Give your expedition a unique name – create a name that will allow you to recognize when and with whom the expedition was conducted.
-* **Team.**  Select a team.  Note: an expedition can only be assigned to one team. In order to add team members from more than one team on a single expedition you need to create a new team with that combined membership. To add team members or create a new team go to settings>members.
+* **Team.**  Select a team.  Note: an expedition can only be assigned to one team. In order to add team members from more than one team on a single expedition you need to create a new team with that combined membership. To add team members or create a new team go to Settings> Members.
 * **ORS.**  Select an ORS. Note: an expedition can only be launched to one specific ORS. If you own more than one ORS or if there are multiple ORS at your site, it is extremely important to keep an accurate record of which is which!
 * **Special instructions.**  Enter any special instructions that you want your team members or volunteers to read when they get the expedition invite.
 * **Start time/Stop time.**  Enter the date/time that your field expedition will actually take place (start and stop). It is very important that the date/times are accurate as these will be used to create events for your expedition. If for some reason the date/times change before your expedition, you must go back to the expedition’s page and edit the date.
