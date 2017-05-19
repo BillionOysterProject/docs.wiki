@@ -62,6 +62,9 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-member-email.png)
 
+4. Once your team member has signed up for the Digital Platform, they will appear on your Team page:
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/team-member-added.png)
 
 to vew curriculum...
 
