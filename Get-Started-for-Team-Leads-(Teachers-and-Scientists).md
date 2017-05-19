@@ -8,10 +8,8 @@ Follow the guide on this page to get ready to launch an expedition!  You'll need
 1. Go to [platform.bop.nyc](platform.bop.nyc) and click "Sign up" in the upper righthand corner.
 2. Fill out your information on the sign up form.  Make sure to select "Team Lead" if you are a teacher or citizen scientist.
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/5831293fad72be032901097c5fc76712af7fc2c4/images/sign-up.png)
-
 3. If your organization isn't listed, click "(not listed?)" next to "Organization" to add your organization.
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/5831293fad72be032901097c5fc76712af7fc2c4/images/add-organization.png)
-
 4. Click "Sign up."  Once your account is approved by BOP staff you'll have full access to the site, but...
 
 ### Register Your Oyster Restoration Station
