@@ -12,6 +12,8 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 
 4. Click "Sign up."  Once your account is approved by BOP staff you'll have full access to the site, but...
 
+***
+
 ### Register Your Oyster Restoration Station
 1. In the left side menu, click on "Restoration" and then "Dashboard."
 
