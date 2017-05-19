@@ -10,7 +10,7 @@ Follow the guide on this page to get ready to launch an expedition!  You'll need
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/5831293fad72be032901097c5fc76712af7fc2c4/images/sign-up.png)
 Note: If your organization isn't listed, click "(not listed?)" next to "Organization" to add your organization.
 
-4. Click "Sign up."  Once your account is approved by BOP staff you'll have full access to the site, but...
+3. Click "Sign up."  Once your account is approved by BOP staff you'll have full access to the site, but...
 
 ***
 
@@ -40,10 +40,15 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-start.png)
 
 3. This will pull up the "Add a team" form.  Fill out the form and upload a team photo, then hit "Add."
+
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-form-1.png)
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-form-photo.png)
 
+4.  Your team is now created!  If you'll be monitoring your Oyster Restoration Station by yourself, you're all set.  If you are a teacher or educator with a group of students, you'll need to add them as team members.  
 
+On your team page, you have two options for adding members to your team.  You can add members individually using the "Add members" button, or you can bulk add members from a spreadsheet using the "Import members" button.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/b24aba1e22cbcfa45aec7bd9a18d641ca431fb2d/images/add-import-members-start.png)
   
 
 
