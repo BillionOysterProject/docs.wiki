@@ -3,7 +3,7 @@ On an expedition, a class or citizen scientist conducts five protocols at their 
 Important: The Platform does not have an autosave feature, so you _must_ hit "Save" manually or you'll risk losing your work!
 
 ### Launch an expedition
-* Before you can launch an expedition, you'll need to have finished the steps on the Get Started page.
+* Before you can launch an expedition, you'll need to have finished the steps on the [Get Started for Team Leads](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Leads-(Teachers-and-Scientists)) page.
 * In the left sidebar...
 
 
