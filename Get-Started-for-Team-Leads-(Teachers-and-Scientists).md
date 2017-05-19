@@ -3,6 +3,7 @@ Follow the guide on this page to get ready to launch an expedition!  You'll need
 1. Sign up for the [BOP Digital Platform](platform.bop.nyc) as a Team Lead if you are a teacher or citizen scientist.  
 2. Register your Oyster Restoration Station.
 3. Create your team (or teams).
+4. Add Team Members (for teachers and groups).
 
 ### Sign Up for the BOP Digital Platform as a Team Lead
 1. Go to [platform.bop.nyc](platform.bop.nyc) and click "Sign up" in the upper righthand corner.
@@ -44,8 +45,10 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-form-1.png)
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-form-photo.png)
 
-4.  Your team is now created!  If you'll be monitoring your Oyster Restoration Station by yourself, you're all set.  If you are a teacher or educator with a group of students, you'll need to add them as team members.  
->On your team page, you have two options for adding members to your team.  You can add members individually using the "Add members" button, or you can bulk add members from a spreadsheet using the "Import members" button.
+4.  Your team is now created!  If you'll be monitoring your Oyster Restoration Station by yourself, you're all set.  If you are a teacher or educator with a group of students, you'll need to add them as team members.
+
+###Add Team Members
+1. On your team page, you have two options for adding members to your team.  You can add members individually using the "Add members" button, or you can bulk add members from a spreadsheet using the "Import members" button.
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/b24aba1e22cbcfa45aec7bd9a18d641ca431fb2d/images/add-import-members-start.png)
   
