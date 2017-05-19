@@ -74,5 +74,5 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/9e09425a7d95c06bbc7747d8cbe76b289b147e1f/csv-sample.png)
 
-HOORAY!  You're all set!  Now you can head on over to the [Expeditions](https://github.com/BillionOysterProject/docs/wiki/Expeditions) page to start collecting data, check out our [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum) page to prepare for your oyster monitoring expedition, or sign up for an Event to learn more about restoration education!
+HOORAY!  You're all set!  Now you can head on over to the [Expeditions](https://github.com/BillionOysterProject/docs/wiki/Expeditions) page to start collecting data, check out our [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum) page to prepare for your oyster monitoring expedition, or sign up for an [Event](https://platform.bop.nyc/events) to learn more about restoration education!
 
