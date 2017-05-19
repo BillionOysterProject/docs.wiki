@@ -47,7 +47,9 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 
 4.  Your team is now created!  If you'll be monitoring your Oyster Restoration Station by yourself, you're all set.  If you are a teacher or educator with a group of students, you'll need to add them as team members.
 
-###Add Team Members
+***
+
+### Add Team Members
 1. On your team page, you have two options for adding members to your team.  You can add members individually using the "Add members" button, or you can bulk add members from a spreadsheet using the "Import members" button.
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/b24aba1e22cbcfa45aec7bd9a18d641ca431fb2d/images/add-import-members-start.png)
