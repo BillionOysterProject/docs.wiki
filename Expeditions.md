@@ -1,6 +1,6 @@
 On an expedition, a class or citizen scientist conducts five protocols at their Oyster Restoration Station and enters their data into the BOP Digital Platform.  This page will show you how to launch an expedition and record data on the Platform.
 
-Important: The Platform does not have an autosave feature, so you _must_ hit "Save" manually or you'll risk losing your work!
+>Important: The Platform does not have an autosave feature, so you _must_ hit "Save" manually or you'll risk losing your work!
 
 ### Launch an expedition
 * Before you can launch an expedition, you'll need to have finished the steps on the [Get Started for Team Leads](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Leads-(Teachers-and-Scientists)) page.
