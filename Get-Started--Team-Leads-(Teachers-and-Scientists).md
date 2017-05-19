@@ -1,0 +1,35 @@
+Follow the guide on this page to get ready to launch an expedition!  You'll need to complete all the steps below before you can enter data you've collected at your Oyster Restoration Station.
+
+1. Sign up for the [BOP Digital Platform](platform.bop.nyc) as a Team Lead if you are a teacher or citizen scientist.  
+2. Register your Oyster Restoration Station.
+3. Create your team (or teams).
+
+### Sign Up for the BOP Digital Platform as a Team Lead
+1. Go to [platform.bop.nyc](platform.bop.nyc) and click "Sign up" in the upper righthand corner.
+2. Fill out your information on the sign up form.  Make sure to select "Team Lead" if you are a teacher or citizen scientist.
+[screenshot]
+3. If your organization isn't listed, click "(not listed?)" next to "Organization" to add your organization.
+[screenshot]
+4. Click "Sign up."  Once your account is approved by BOP staff you'll have full access to the site, but...
+
+### Register Your Oyster Restoration Station
+1. In the left side menu, click on "Restoration" and then "Dashboard."
+[screenshot]
+2. On the righthand side of the Dashboard, you'll see a "My ORS" section with the message, "No ORS yet!  Why don't you register one?"  Click the link on "register one" to open up the "Register an ORS" form.
+[screenshot]
+3. Fill out all of the fields in the form, upload a photo of your ORS, and click "Register" at the bottom to complete your ORS registration.
+[screenshot]
+
+### Create Your Team
+
+  
+
+
+
+to vew curriculum...
+
+* sign up
+* fill out profile + picture
+* org profile
+* teams
+ register ors
