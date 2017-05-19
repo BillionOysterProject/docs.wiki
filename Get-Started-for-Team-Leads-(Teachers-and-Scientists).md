@@ -40,7 +40,6 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-start.png)
 
 3. This will pull up the "Add a team" form.  Fill out the form and upload a team photo, then hit "Add."
-
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-form-1.png)
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/create-team-form-photo.png)
 
