@@ -13,13 +13,15 @@ On an expedition, a class or citizen scientist conducts five protocols at their 
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/expeditions-page.png)
 
+3. Fill out the expedition launch form- look under the screenshot for some explanatory notes about each field.
 
-Click “create an expedition” and you will be taken to the expedition launch form.
-2.     Give your expedition a unique name – create a name that will allow you to recognize when and with whom the expedition was conducted.
-3.     Select a team. Note: an expedition can only be assigned to one team. In order to add team members from more than one team on a single expedition you would need to create a new team with that combined membership. To add team members or create a new team go to settings>members.
-4.     Select an ORS. Note: an expedition can only be launched to one specific ORS. If you own more than one ORS or if there are multiple ORS at your site, it is extremely important to keep an accurate record of which is which!
-5.     Enter any special instructions that you want your team members or volunteers to read when they get the expedition invite.
-6.     Enter the date/time that your field expedition will actually take place (start and stop). It is very important that the date/times are accurate as these will be used to create events for your expedition. If for some reason the date/times change before your expedition, you must go back to the expedition’s page and edit the date.
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/194f81367209b861127b1dd9006197331c844f48/images/expedition-form.png)
+
+* Expedition name.  Give your expedition a unique name – create a name that will allow you to recognize when and with whom the expedition was conducted.
+* Team.  Select a team.  Note: an expedition can only be assigned to one team. In order to add team members from more than one team on a single expedition you need to create a new team with that combined membership. To add team members or create a new team go to settings>members.
+* ORS.  Select an ORS. Note: an expedition can only be launched to one specific ORS. If you own more than one ORS or if there are multiple ORS at your site, it is extremely important to keep an accurate record of which is which!
+* Enter any special instructions that you want your team members or volunteers to read when they get the expedition invite.
+* Enter the date/time that your field expedition will actually take place (start and stop). It is very important that the date/times are accurate as these will be used to create events for your expedition. If for some reason the date/times change before your expedition, you must go back to the expedition’s page and edit the date.
 7.     Click the “publish to events” box if you want your expedition to be automatically listed on the events page as an upcoming event. This will help you recruit volunteers.
 8.     Assign team members to one or more protocols by dragging their names into the appropriate columns. Or click “auto assign” and the system will assign all team members randomly to one protocol. Please note, team members cannot be assigned on a mobile device so expeditions cannot be launched from the field! If two or more team members are assigned to the same protocol and enter data at the same time, they will overwrite each other. To avoid this team leads may consider inviting only one team member per protocol to function as the “scribe.”
 9.     After you have assigned at least one team member to each protocol, click launch. This will automatically send email invitations to the selected team members with a link to their assigned protocol.
