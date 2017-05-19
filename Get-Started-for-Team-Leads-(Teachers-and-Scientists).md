@@ -11,7 +11,7 @@ Follow the guide on this page to get ready to launch an expedition!  You'll need
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/5831293fad72be032901097c5fc76712af7fc2c4/images/sign-up.png)
 Note: If your organization isn't listed, click "(not listed?)" next to "Organization" to add your organization.
 
-3. Click "Sign up."  Once your account is approved by BOP staff you'll have full access to the site, but...
+3. Click "Sign up."  Once your account is approved by BOP staff you'll have full access to the site.
 
 ***
 
@@ -66,10 +66,13 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/team-member-added.png)
 
-to vew curriculum...
+5. If you want to bulk import your members instead, click "Import members" to pull up the Import members form.
 
-* sign up
-* fill out profile + picture
-* org profile
-* teams
- register ors
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/9e09425a7d95c06bbc7747d8cbe76b289b147e1f/import-team-form.png)
+
+6. Use your preferred spreadsheet application to create a list of team members in the format below, then save the file as a .csv file and upload it to the form.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/9e09425a7d95c06bbc7747d8cbe76b289b147e1f/csv-sample.png)
+
+HOORAY!  You're all set!  Now you can head on over to the [Expeditions](https://github.com/BillionOysterProject/docs/wiki/Expeditions) page to start collecting data, check out our [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum) page to prepare for your oyster monitoring expedition, or sign up for an Event to learn more about restoration education!
+
