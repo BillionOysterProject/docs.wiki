@@ -5,12 +5,16 @@ On an expedition, a class or citizen scientist conducts five protocols at their 
 ### Launch an expedition
 >Before you can launch an expedition, you'll need to have finished the steps on the [Get Started for Team Leads](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Leads-(Teachers-and-Scientists)) page.
 
+1. In the left side menu, click on "Restoration" and then "Expeditions."
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/find-expedition-sidebar.png)
+
+2. On the Expeditions page, click on "Create an expedition."
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/images/expeditions-page.png)
 
 
-
-
-How to create an expedition:
-1.     Click “create an expedition” and you will be taken to the expedition launch form.
+Click “create an expedition” and you will be taken to the expedition launch form.
 2.     Give your expedition a unique name – create a name that will allow you to recognize when and with whom the expedition was conducted.
 3.     Select a team. Note: an expedition can only be assigned to one team. In order to add team members from more than one team on a single expedition you would need to create a new team with that combined membership. To add team members or create a new team go to settings>members.
 4.     Select an ORS. Note: an expedition can only be launched to one specific ORS. If you own more than one ORS or if there are multiple ORS at your site, it is extremely important to keep an accurate record of which is which!
