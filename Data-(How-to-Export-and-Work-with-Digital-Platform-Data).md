@@ -16,7 +16,7 @@ screenshot-2016-12-02-12-20-55
 
 
 
-For this guide, we're going to look at specific data from every expedition, so we'll leave the "Refine" section blank, and move on to the second option, "Select the parameters to compare."  This section allows you to choose entire protocols by clicking the checkboxes at the top, or specific parameters within the protocols by checking the box next to each one.  Since salinity can have a significant impact on both oyster growth and mortality, we'll look at "Oyster Measurements" and "Salinity."  (You can read more about the impact of salinity on oyster growth in blog posts recapping two of our BOP-CCERS Colloquia- a survey of oyster research presented by Professor David Kimbro, and the history of the oyster fishery in New Jersey.)
+For this guide, we're going to look at specific data from every expedition, so we'll leave the "Refine" section blank, and move on to the second option, "Select the parameters to compare."  This section allows you to choose entire protocols by clicking the checkboxes at the top, or specific parameters within the protocols by checking the box next to each one.  Since salinity can have a significant impact on both oyster growth and mortality, we'll look at "Oyster Measurements" and "Salinity."  
 
 screenshot-2016-12-02-12-41-57
 
