@@ -1,4 +1,6 @@
-You can sign up for the BOP Digital Platform as either a Team Lead (for teachers and scientists), or a Team Member (students).  This page will show you how to sign up for both.  
+You can sign up for the BOP Digital Platform as either a Team Member (students), or a Team Lead (for teachers and scientists) .  This page will show you how to sign up for both.  
+
+### Sign Up for the BOP Digital Platform as a Team Member
 
 ### Sign Up for the BOP Digital Platform as a Team Lead
 1. Go to [platform.bop.nyc](platform.bop.nyc) and click "Sign up" in the upper righthand corner.
@@ -7,5 +9,3 @@ You can sign up for the BOP Digital Platform as either a Team Lead (for teachers
 Note: If your organization isn't listed, click "(not listed?)" next to "Organization" to add your organization.
 
 3. Click "Sign up."  Once your account is approved by BOP staff you'll have full access to the site.
-
-### Sign Up for the BOP Digital Platform as a Team Member
