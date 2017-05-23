@@ -4,5 +4,3 @@
 * Instructions for entering data into each protocol are found in the ORS field science manual and/or next to each field in the protocol.
 * Team members can submit data in the field at the end of the expedition, or return to the classroom to check data and submit at a later time. 
 * Once the team member submits data, their team lead receives an email notification that the form has been submitted. Team leads must then review their teams data for accuracy. Team leads then approve and publish the data, or, if there are errors or discrepancies, team leads return the protocols to the appropriate team members with a note indicating the errors. The team member is then expected to make changes and resubmit. This process can continue indefinitely until the team lead approves and publishes the data.
-
->Note: protocols are submitted and published individually. An expedition can be published with fewer than five protocols; however, BOP always prefers all five protocols to be published if the situation allows. Once the protocol data is published it becomes viewable and downloadable to all Digital Platform users.
