@@ -20,6 +20,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 * Oyster Restoration Stations
     - Register your ORS
     - Find other ORS
+* Profile
 * [Sign up](https://github.com/BillionOysterProject/docs/wiki/Sign-Up)
 * Teams
     - Create a team
