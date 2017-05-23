@@ -18,7 +18,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 * **Expeditions**
     - [Expeditions How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide)
     - [Create an expedition](https://github.com/BillionOysterProject/docs/wiki/Create-an-expedition)
-    - Enter expedition data
+    - [Enter expedition data](https://github.com/BillionOysterProject/docs/wiki/Enter-expedition-data)
 * **Organizations**
 * **Oyster Restoration Stations**
     - Register your ORS
