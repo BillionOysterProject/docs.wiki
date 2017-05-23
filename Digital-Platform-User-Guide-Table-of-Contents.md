@@ -8,6 +8,8 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 * [Data](https://github.com/BillionOysterProject/docs/wiki/Data-(How-to-Export-and-Work-with-Digital-Platform-Data))
 * [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum)
 * Oyster Restoration Stations
+    - Register your ORS
+    - Find other ORS
 
 
 
