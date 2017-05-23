@@ -2,7 +2,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 
 ### Help Topics
 * **Curriculum**
-    - [Curriculum How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Curriculum)
+    - [Curriculum How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Curriculum-How-To-Guide)
     - View and search for units and lessons
     - Save a lesson to My Library
     - Create a lesson
@@ -16,7 +16,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
     - Work with data in a spreadsheet application
 * **Events**
 * **Expeditions**
-    - [Expeditions How-To Guide]((https://github.com/BillionOysterProject/docs/wiki/Expeditions))
+    - [Expeditions How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide)
     - Create an expedition
     - Enter expedition data
 * **Organizations**
