@@ -1,19 +1,22 @@
 We're so excited you've joined us on the Billion Oyster Project Digital Platform!  If you're a teacher or citizen scientist, the [Get Started for Team Leads (Teachers and Scientists)](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Leads-(Teachers-and-Scientists)) page will get you ready to launch an expedition.  If you're a student, the [Get Started for Team Members (Students)](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Members-(Students)) page will get you ready to enter data from the five protocols. 
 
 ### Help Topics
-* [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum)
+* **Curriculum**
+    - [Curriculum How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Curriculum)
     - View and search for units and lessons
     - Save a lesson to My Library
     - Create a lesson
     - Fork a lesson (copy and modify)
     - Give feedback and log teaching a lesson
 * [Data](https://github.com/BillionOysterProject/docs/wiki/Data-(How-to-Export-and-Work-with-Digital-Platform-Data))
+    - Data How-To Guide
     - View your own expedition data
     - View data from other expeditions
     - Export data
     - Work with data in a spreadsheet application
 * Events
 * [Expeditions](https://github.com/BillionOysterProject/docs/wiki/Expeditions)
+    - Expeditions How-To Guide
     - Create an expedition
     - Enter expedition data
 * Organizations
