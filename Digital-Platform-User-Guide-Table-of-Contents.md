@@ -8,24 +8,24 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
     - Create a lesson
     - Fork a lesson (copy and modify)
     - Give feedback and log teaching a lesson
-* [Data](https://github.com/BillionOysterProject/docs/wiki/Data-(How-to-Export-and-Work-with-Digital-Platform-Data))
-    - Data How-To Guide
+* **Data**
+    - [Data How-To Guide]((https://github.com/BillionOysterProject/docs/wiki/Data-(How-to-Export-and-Work-with-Digital-Platform-Data)))
     - View your own expedition data
     - View data from other expeditions
     - Export data
     - Work with data in a spreadsheet application
-* Events
-* [Expeditions](https://github.com/BillionOysterProject/docs/wiki/Expeditions)
-    - Expeditions How-To Guide
+* **Events**
+* **Expeditions**
+    - [Expeditions How-To Guide]((https://github.com/BillionOysterProject/docs/wiki/Expeditions))
     - Create an expedition
     - Enter expedition data
-* Organizations
-* Oyster Restoration Stations
+* **Organizations**
+* **Oyster Restoration Stations**
     - Register your ORS
     - Find other ORS
-* Profile
+* **Profile**
 * [Sign up](https://github.com/BillionOysterProject/docs/wiki/Sign-Up)
-* Teams
+* **Teams**
     - Create a team
     - Add team members
 
