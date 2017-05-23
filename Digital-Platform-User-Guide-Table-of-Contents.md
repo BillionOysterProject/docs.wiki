@@ -21,7 +21,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
     - [Enter expedition data](https://github.com/BillionOysterProject/docs/wiki/Enter-expedition-data)
 * **Organizations**
 * **Oyster Restoration Stations**
-    - Register your ORS
+    - [Register your ORS](https://github.com/BillionOysterProject/docs/wiki/Register-your-ORS)
     - Find other ORS
 * **Profile**
 * [Sign up](https://github.com/BillionOysterProject/docs/wiki/Sign-Up)
