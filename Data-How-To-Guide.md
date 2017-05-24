@@ -82,7 +82,7 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.07.01.png)  
 
 
-* In this case, we don't need to look at each substrate shell individually- instead we'll look at the data for all of the substrate shells as a whole.  This is a little tricky- you'll need to read the labels carefully.  Notice that in row #132 below, the last row of data for Substrate Shell #10, the text says "Average size of live oysters (mm)."  But in row #133, the first row of data for all of the substrate shells, it says "Minimum size of all live oysters (mm)."  So in this case, we can delete all of the rows up to and including row #132.  
+* In this case, we don't need to look at each substrate shell individually- instead we'll look at the data for all of the substrate shells as a whole.  This is a little tricky- you'll need to read the labels carefully.  Notice that in row #132 below, the last row of data for Substrate Shell #10, the text says "Average size of live oysters (mm)."  But in row #133, the first row of data for all of the substrate shells, it says "Minimum size of _all_ live oysters (mm)."  So in this case, we can delete all of the rows up to and including row #132.  
 
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.12.41.png)  
@@ -94,11 +94,12 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.21.06.png)  
 
 
-* We can make this even simpler by just looking at the average size of all live oysters and the average salinity, so you can delete all of the rows except for "Average size of all live oysters (mm)" and the salinity values in the row marked "Average."  Since the row "Unit" tells us that the salinity was measured in PPT or "parts per thousand," we can rename the "Average" row to "Average Salinity (ppt)" so that it's easier to understand what we're looking at:
+* We can make this even simpler by just looking at the average size of all live oysters and the average salinity, so you can delete all of the rows except for "Average size of all live oysters (mm)" and the salinity values in the row marked "Average."  Since the row "Unit" tells us that the salinity was measured in PPT or "parts per thousand," we can rename the "Average" row to "Average Salinity (ppt)" so that it's easier to understand what we're looking at:  
 
-screenshot-2016-12-02-14-40-35
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.40.35.png)  
 
-This is pretty good, but it's still a little tough to see all of the expedition names at the top, so we can transpose the variables, which means switching the rows with the columns, so that it will look like this:
+
+* This is pretty good, but it's still a little tough to see all of the expedition names at the top, so we can transpose the variables, which means switching the rows with the columns, so that it will look like this:
 
 screenshot-2016-12-02-14-53-16
 
