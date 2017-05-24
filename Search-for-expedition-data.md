@@ -4,7 +4,9 @@
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/885e37d05887374be3504e02b70ed8aba021f366/Screenshot%202017-05-24%2014.16.08.png)
 
 
-* This pulls up the "Data" page, which has two tabs: "Search" and "Download."  The default display is on "Search."  Type in a keyword and hit "enter" to display all expeditions that include that keyword below.  For example, this is what a search for "oyster toadfish" turns up: 
+* This pulls up the "Data" page, which has two tabs: "Search" and "Download."  The default display is on "Search."  Type in a keyword and hit "enter" to display all expeditions that include that keyword below.  (Note: the platform will start searching after each letter you type, so you may need to give it a minute to finish.)  
+
+    For example, this is what a search for "oyster toadfish" turns up: 
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202017-05-24%2013.28.24.png)  
 
