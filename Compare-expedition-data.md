@@ -27,7 +27,7 @@
 
 * When you check the parameter boxes, _some_ but not _all_ of the available data will display below under "View or download data."  This is what displays when "oyster measurements" and "salinity" are selected:
 
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/885e37d05887374be3504e02b70ed8aba021f366/Screenshot%202017-05-24%2014.09.46.png)
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/818a7da824ec188d6e83b0196260de0bb3c96ec7/Screenshot%202017-05-24%2016.42.41.png)
 
 
 * To see all of the data related to oyster measurements and salinity, you'll need to download it and work with it in a spreadsheet program like Excel, which we've covered in the next section of this guide.
