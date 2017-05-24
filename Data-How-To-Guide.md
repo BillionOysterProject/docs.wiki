@@ -21,28 +21,41 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 
 
 * For this guide, we're going to look at specific data from every expedition, so we'll leave the "Filter" section blank, and move on to the second option, "Select the parameters to display."  This section allows you to choose entire protocols by clicking the checkboxes at the top, or specific parameters within the protocols by checking the box next to each one.  Since salinity can have a significant impact on both oyster growth and mortality, we'll look at "Oyster Measurements" and "Salinity."  
->Note: after you click the first parameter, give the platform a few seconds to load before clicking the second parameter.
+
+    *Note: after you click the first parameter, give the platform a few seconds to load before clicking the second parameter.  
+
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/f2514d9635e5b227ae08fb49ffa4528162dd849f/Screenshot%202017-05-24%2014.27.18.png)
 
 
 * When you check the "Oyster Measurements" and "Salinity" boxes, a third option will appear below the parameters, displaying, in this case, _some_ but not _all_ of the available data.  
 
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/885e37d05887374be3504e02b70ed8aba021f366/Screenshot%202017-05-24%2014.09.46.png)
 
 
-To see all of the data, one option is to download the data and work with it in Excel.  Click the "Download all data" button on the right to download the data as a .csv file.
+* To see all of the data related to oyster measurements and salinity, you'll need to download it and work with it in a spreadsheet program like Excel, which we've covered in the next section of this guide.
 
-data-results
+***
 
-".csv" stands for "Comma Separated Values."  This kind of file separates out bits of data using commas.  It's easy for a computer to read this information, but if you looked at it in a text editor, it could be tricky to read:
+### Download data and work with it in a spreadsheet application  
 
-screenshot-2016-12-02-13-08-13
+* After selecting which data you want to view on the "Data" page, click the "Download results" button on the right to download the data as a .csv file.
 
-That's why we use a spreadsheet program like Excel that visibly separates the data into rows and columns.  "Rows" are the boxes running horizontally across a sheet, and they're labeled with numbers.  "Columns" are the boxes running vertically across a sheet, and they're labeled with letters.  Each individual box is called a "cell."  (To tell people which cell you're looking at, you label it with the column letter and the row number.  The cell selected in the picture below is "A1.")  When you click on the .csv file you've just downloaded, it's most likely that your computer will automatically open it in Excel (or a similar spreadsheet program like Numbers on a Mac).  Here's that same data in Excel:
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/bc7da410c9d386b016fd8d54e2ccdba844b991e2/Screenshot%202017-05-24%2014.34.50.png)
 
-screenshot-2016-12-02-11-49-55
+* ".csv" stands for "Comma Separated Values."  This kind of file separates out bits of data using commas.  It's easy for a computer to read this information, but if you looked at it in a text editor, it could be tricky to read:
 
-That's still a little tough to look at, so we can start by making some modifications to make the spreadsheet more readable.  The first row at the top of this spreadsheet labels which expedition the data comes from.  You might make that row bold so it stands out.  If you click the row label "1" on the left, it will select the entire row.  Now, if you make a change, it will make a change to the entire row.  Use the keyboard shortcut control + B (Windows) or command + B (Mac) to make the row bold:
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2013.08.13.png)
+
+
+* That's why we use a spreadsheet program like Excel, which visibly separates the data into rows and columns.  "Rows" are the boxes running horizontally across a sheet, and they're labeled with numbers.  "Columns" are the boxes running vertically across a sheet, and they're labeled with letters.  Each individual box is called a "cell."  (To tell people which cell you're looking at, you label it with the column letter and the row number.  The cell selected in the picture below is "A1.")  When you click on the .csv file you've just downloaded, it's most likely that your computer will automatically open it in Excel (or a similar spreadsheet program like Numbers on a Mac).  Here's that same data in Excel:  
+
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/1c784959922c754f45ea7ffcf5e875fadb55e126/Screenshot%202016-12-02%2011.49.55.png)  
+
+
+* That's still a little tough to look at, so we can start by making some modifications to make the spreadsheet more readable.  The first row at the top of this spreadsheet labels which expedition the data comes from.  You might make that row bold so it stands out.  If you click the row label "1" on the left, it will select the entire row.  Now, if you make a change, it will make a change to the entire row.  Use the keyboard shortcut control + B (Windows) or command + B (Mac) to make the row bold:
 
 screenshot-2016-12-02-13-31-26
 
