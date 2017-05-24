@@ -76,21 +76,19 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2013.41.18.png)  
 
 
-* This looks a little better, but there's still a lot of extra data we don't need in this spreadsheet, and that makes it harder to look at the data we do need.  For example, the "Outer side photo" row (row #4), contains information about where the picture of Substrate Shell #1 is digitally stored.  That allows the platform to retrieve and display that particular picture, but it's not so useful for us right now.  (Note: if you want to see what data or formulas are in a particular cell, select that cell and that information will display in the box at the top of the spreadsheet.)  
+* This looks a little better, but there's still a lot of extra data we don't need in this spreadsheet, and that makes it harder to look at the data we _do_ need.  It's really helpful to decide exactly what you want to look at and then delete the rest.  When you look at "Oyster Measurements," you have access to the following data about each of the ten substrate shells:  
 
 
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2013.55.57.png)  
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.07.01.png)  
 
 
-* Now is when you'll need to decide what exactly you want to look at.  When you look at "Oyster Measurements," you have access to the following data about each of the ten substrate shells:
+* In this case, we don't need to look at each substrate shell individually- instead we'll look at the data for all of the substrate shells as a whole.  This is a little tricky- you'll need to read the labels carefully.  Notice that in row #132 below, the last row of data for Substrate Shell #10, the text says "Average size of live oysters (mm)."  But in row #133, the first row of data for all of the substrate shells, it says "Minimum size of all live oysters (mm)."  So in this case, we can delete all of the rows up to and including row #132.  
 
-screenshot-2016-12-02-14-07-01
 
-In this case, we don't need to look at each substrate shell individually- instead we'll look at the data for all of the substrate shells as a whole.  This is a little tricky- you'll need to read the labels carefully.  Notice that in row #132 below, the last row of data for Substrate Shell #10, the text says "Average size of live oysters (mm)."  But in row #133, the first row of data for all of the substrate shells, it says "Minimum size of all live oysters (mm)."  So in this case, we can delete all of the rows up to and including row #132.
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.12.41.png)  
 
-screenshot-2016-12-02-14-12-41
 
-Now we're left with a much more manageable 12 rows of data:
+* Now we're left with a much more manageable 12 rows of data:
 
 screenshot-2016-12-02-14-21-06
 
