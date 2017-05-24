@@ -26,8 +26,8 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 * **Profile**
 * [Sign up](https://github.com/BillionOysterProject/docs/wiki/Sign-Up)
 * **Teams**
-    - Create a team
-    - Add team members
+    - [Create a team](https://github.com/BillionOysterProject/docs/wiki/Create-a-team)
+    - [Add team members](https://github.com/BillionOysterProject/docs/wiki/Add-team-members)
 
 
 
