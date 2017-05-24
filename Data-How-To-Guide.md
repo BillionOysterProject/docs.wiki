@@ -70,15 +70,19 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 ![](https://github.com/BillionOysterProject/docs/blob/master/Screenshot%202016-12-02%2013.39.11.png)  
 
 
-This will widen the column so that it's as wide as the longest label.  While you're at it, you might make this whole column bold as well:
+* This will widen the column so that it's as wide as the longest label.  While you're at it, you might make this whole column bold as well:  
 
-screenshot-2016-12-02-13-41-18
 
-This looks a little better, but there's still a lot of extra data we don't need in this spreadsheet, and that makes it harder to look at the data we do need.  For example, the "Outer side photo" row (row #4), contains information about where the picture of Substrate Shell #1 is digitally stored.  That allows the platform to retrieve and display that particular picture, but it's not so useful for us right now.  (Note: if you want to see what data or formulas are in a particular cell, select that cell and that information will display in the box at the top of the spreadsheet.)
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2013.41.18.png)  
 
-screenshot-2016-12-02-13-55-57
 
-Now is when you'll need to decide what exactly you want to look at.  When you look at "Oyster Measurements," you have access to the following data about each of the ten substrate shells:
+* This looks a little better, but there's still a lot of extra data we don't need in this spreadsheet, and that makes it harder to look at the data we do need.  For example, the "Outer side photo" row (row #4), contains information about where the picture of Substrate Shell #1 is digitally stored.  That allows the platform to retrieve and display that particular picture, but it's not so useful for us right now.  (Note: if you want to see what data or formulas are in a particular cell, select that cell and that information will display in the box at the top of the spreadsheet.)  
+
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2013.55.57.png)  
+
+
+* Now is when you'll need to decide what exactly you want to look at.  When you look at "Oyster Measurements," you have access to the following data about each of the ten substrate shells:
 
 screenshot-2016-12-02-14-07-01
 
