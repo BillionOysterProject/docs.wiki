@@ -88,11 +88,13 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.12.41.png)  
 
 
-* Now we're left with a much more manageable 12 rows of data:
+* Now we're left with a much more manageable 12 rows of data:  
 
-screenshot-2016-12-02-14-21-06
 
-We can make this even simpler by just looking at the average size of all live oysters and the average salinity, so you can delete all of the rows except for "Average size of all live oysters (mm)" and the salinity values in the row marked "Average."  Since the row "Unit" tells us that the salinity was measured in PPT or "parts per thousand," we can rename the "Average" row to "Average Salinity (ppt)" so that it's easier to understand what we're looking at:
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.21.06.png)  
+
+
+* We can make this even simpler by just looking at the average size of all live oysters and the average salinity, so you can delete all of the rows except for "Average size of all live oysters (mm)" and the salinity values in the row marked "Average."  Since the row "Unit" tells us that the salinity was measured in PPT or "parts per thousand," we can rename the "Average" row to "Average Salinity (ppt)" so that it's easier to understand what we're looking at:
 
 screenshot-2016-12-02-14-40-35
 
