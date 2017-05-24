@@ -99,28 +99,39 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.40.35.png)  
 
 
-* This is pretty good, but it's still a little tough to see all of the expedition names at the top, so we can transpose the variables, which means switching the rows with the columns, so that it will look like this:
+* This is pretty good, but it's still a little tough to see all of the expedition names at the top, so we can transpose the variables, which means switching the rows with the columns, so that it will look like this:  
 
-screenshot-2016-12-02-14-53-16
 
-To transpose the variables, select the range of cells you want to transpose.  (Note: this won't work if you use "Select All," or if you select the entire row and column.  Make sure to just select the cells.)  Use the keyboard shortcut control + C (Windows) or command + C (Mac) to copy the data, or right click and select "Copy":
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.53.16.png)  
 
-screenshot-2016-12-02-14-43-28
 
-At the bottom of the Excel screen, click the "+" tab to open up a new worksheet:
+* To transpose the variables, select the range of cells you want to transpose.  (Note: this won't work if you use "Select All," or if you select the entire row and column.  Make sure to just select the cells.)  Use the keyboard shortcut control + C (Windows) or command + C (Mac) to copy the data, or right click and select "Copy":  
 
-screenshot-2016-12-02-14-44-09
 
-Select the first cell, A1, in the new sheet.  Right click and select "Paste Special":
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.43.28.png)  
 
-screenshot-2016-12-02-14-44-31
 
-This will bring up the "Paste Special" options- select "Values" and "Transpose" and click "OK":
+* At the bottom of the Excel screen, click the "+" tab to open up a new worksheet:  
 
-screenshot-2016-12-02-14-52-07
 
-Now, your sheet will display the expeditions in the first column, and the average length and average salinity in the first row.  You can even get fancy and start adding in charts and graphs.  Go to the top menu and click "Insert" and then "Charts..." to pull up your options- but think carefully about how you'll display your data!  Looking at the graph below, does it really tell you anything conclusive about oyster growth and salinity?  Or does it prompt more questions than answers?  Are there further modifications to your data set that would make it more useful?  Do you need more data?
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.44.09.png)  
 
-screenshot-2016-12-02-15-11-17
+
+* Select the first cell, A1, in the new sheet.  Right click and select "Paste Special":  
+
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.44.31.png)  
+
+
+* This will bring up the "Paste Special" options- select "Values" and "Transpose" and click "OK":  
+
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2014.52.07.png)  
+
+
+* Now, your sheet will display the expeditions in the first column, and the average length and average salinity in the first row.  You can even get fancy and start adding in charts and graphs.  Go to the top menu and click "Insert" and then "Charts..." to pull up your options- but think carefully about how you'll display your data!  Looking at the graph below, does it really tell you anything conclusive about oyster growth and salinity?  Or does it prompt more questions than answers?  Are there further modifications to your data set that would make it more useful?  Do you need more data?
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2015.11.17.png)  
+
 
 What can you learn from your ORS data?  From everyone's ORS data?  Log on to the BOP Digital Platform and start poking around to find out!
