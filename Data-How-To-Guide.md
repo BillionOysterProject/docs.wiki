@@ -49,7 +49,11 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2013.08.13.png)
 
 
-* That's why we use a spreadsheet program like Excel, which visibly separates the data into rows and columns.  "Rows" are the boxes running horizontally across a sheet, and they're labeled with numbers.  "Columns" are the boxes running vertically across a sheet, and they're labeled with letters.  Each individual box is called a "cell."  (To tell people which cell you're looking at, you label it with the column letter and the row number.  The cell selected in the picture below is "A1.")  When you click on the .csv file you've just downloaded, it's most likely that your computer will automatically open it in Excel (or a similar spreadsheet program like Numbers on a Mac).  Here's that same data in Excel:  
+* That's why we use a spreadsheet program like Excel, which visibly separates the data into rows and columns.  
+    - "Rows" are the boxes running horizontally across a sheet, and they're labeled with numbers.  
+    - "Columns" are the boxes running vertically across a sheet, and they're labeled with letters.  
+    - Each individual box is called a "cell."  (To tell people which cell you're looking at, you label it with the column letter and the row number.  The cell selected in the picture below is "A1.")  
+    - When you click on the .csv file you've just downloaded, it's most likely that your computer will automatically open it in Excel (or a similar spreadsheet program like Numbers on a Mac).  Here's that same data in Excel:  
 
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/1c784959922c754f45ea7ffcf5e875fadb55e126/Screenshot%202016-12-02%2011.49.55.png)  
@@ -57,11 +61,14 @@ BOP students and scientists use data from the BOP Digital Platform to conduct or
 
 * That's still a little tough to look at, so we can start by making some modifications to make the spreadsheet more readable.  The first row at the top of this spreadsheet labels which expedition the data comes from.  You might make that row bold so it stands out.  If you click the row label "1" on the left, it will select the entire row.  Now, if you make a change, it will make a change to the entire row.  Use the keyboard shortcut control + B (Windows) or command + B (Mac) to make the row bold:
 
-screenshot-2016-12-02-13-31-26
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/master/Screenshot%202016-12-02%2013.31.26.png)  
 
-The first column contains the labels for each kind of data you're looking at, like "Average shell length" or "Minimum shell length."  But if you look at the picture below, you can see that the labels get squished in this column so that you can't read the whole thing.  To widen the column, double click the line between columns "A" and "B."
 
-screenshot-2016-12-02-13-39-11
+* The first column contains the labels for each kind of data you're looking at, like "Average shell length" or "Minimum shell length."  But if you look at the picture below, you can see that the labels get squished in this column so that you can't read the whole thing.  To widen the column, double click the line between columns "A" and "B."  
+
+
+![](https://github.com/BillionOysterProject/docs/blob/master/Screenshot%202016-12-02%2013.39.11.png)  
+
 
 This will widen the column so that it's as wide as the longest label.  While you're at it, you might make this whole column bold as well:
 
