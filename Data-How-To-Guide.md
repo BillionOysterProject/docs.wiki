@@ -1,28 +1,36 @@
-Go to platform.bop.nyc and sign in.  Move your mouse over to the left sidebar and click on "Restoration Stations" followed by "Data":
+BOP students and scientists use data from the BOP Digital Platform to conduct original research in NY Harbor!  This guide will walk you through viewing your own data, comparing data from multiple expeditions, exporting the data to a spreadsheet application like Excel, and working with the data in Excel.
 
-cropped-view
-
-
-
-This pulls up the "Data" page, which has two tabs: "Search" and "Compare."  Click on "Compare":
-
-screenshot-2016-12-02-11-44-04
+### Compare expedition data
+* Go to [platform.bop.nyc](platform.bop.nyc) and sign in.  Move your mouse over to the left sidebar and click on "Restoration" followed by "Data":
 
 
-
-"Compare" gives you two options- the first option is "Refine the expeditions to compare."  (For example, you might want to only look at data from your ORS location or from your own team or class.)
-
-screenshot-2016-12-02-12-20-55
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/885e37d05887374be3504e02b70ed8aba021f366/Screenshot%202017-05-24%2014.16.08.png)
 
 
+* This pulls up the "Data" page, which has two tabs: "Search" and "Download."  Click on "Download":
 
-For this guide, we're going to look at specific data from every expedition, so we'll leave the "Refine" section blank, and move on to the second option, "Select the parameters to compare."  This section allows you to choose entire protocols by clicking the checkboxes at the top, or specific parameters within the protocols by checking the box next to each one.  Since salinity can have a significant impact on both oyster growth and mortality, we'll look at "Oyster Measurements" and "Salinity."  
 
-screenshot-2016-12-02-12-41-57
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/e2b1cf01e94ac791c9cf9f49f9da9c17fa1b4ef3/Screenshot%202017-05-24%2013.31.16.png)
+
+
+* "Download" gives you three options- the first option is "Filter the expeditions."  (For example, you might want to only look at data from your own school.)
+
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/8a0764860b529477b7874f293140896e45351b3b/Screenshot%202017-05-24%2014.20.42.png)
 
 
 
-When you check the "Oyster Measurements" and "Salinity" boxes, a third option will appear below the parameters, displaying, in this case, some but not all of the available data.  To see all of the data, one option is to download the data and work with it in Excel.  Click the "Download all data" button on the right to download the data as a .csv file.
+* For this guide, we're going to look at specific data from every expedition, so we'll leave the "Filter" section blank, and move on to the second option, "Select the parameters to display."  This section allows you to choose entire protocols by clicking the checkboxes at the top, or specific parameters within the protocols by checking the box next to each one.  Since salinity can have a significant impact on both oyster growth and mortality, we'll look at "Oyster Measurements" and "Salinity."  
+>Note: after you click the first parameter, give the platform a few seconds to load before clicking the second parameter.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/f2514d9635e5b227ae08fb49ffa4528162dd849f/Screenshot%202017-05-24%2014.27.18.png)
+
+
+* When you check the "Oyster Measurements" and "Salinity" boxes, a third option will appear below the parameters, displaying, in this case, _some_ but not _all_ of the available data.  
+
+
+
+To see all of the data, one option is to download the data and work with it in Excel.  Click the "Download all data" button on the right to download the data as a .csv file.
 
 data-results
 
