@@ -10,7 +10,7 @@
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/e2b1cf01e94ac791c9cf9f49f9da9c17fa1b4ef3/Screenshot%202017-05-24%2013.31.16.png)
 
 
-* "Download" gives you three options- the first option is "Filter the expeditions."  For example, you might want to only look at data from your own school.  Start typing in the field to bring up a dropdown list of options, and select your school.  Here, selecting the organization "Central Park East 2" will give us data from six expeditions:
+* "Download" gives you three options- the first option is "Filter the expeditions."  For example, you might want to only look at data from your own school.  Start typing in the field to bring up a dropdown list of options, and select your school.  Here, selecting the organization "Central Park East 2" gives us data from six expeditions:
 
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/d4eb3b9360bc6a4fa6b5acdb750d8a88951d3643/Screenshot%202017-05-24%2016.32.08.png)
