@@ -4,8 +4,10 @@
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/885e37d05887374be3504e02b70ed8aba021f366/Screenshot%202017-05-24%2014.16.08.png)
 
 
-* This pulls up the "Data" page, which has two tabs: "Search" and "Download."  The default display is on "Search."  By typing your team name into the "Team" field, you can view every expedition your team has published:  
+* This pulls up the "Data" page, which has two tabs: "Search" and "Download."  Click on "Download":
 
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/c9ca8dbeea998d900f1edbb99e1fa9248944a8de/Screenshot%202017-05-24%2017.52.20.png)
 
-* Note: teachers can also filter by Team Lead to pull up all the expeditions their classes have published.
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/e2b1cf01e94ac791c9cf9f49f9da9c17fa1b4ef3/Screenshot%202017-05-24%2013.31.16.png)
+
+
+* "Download" gives you three options- the first option is "Filter the expeditions."
