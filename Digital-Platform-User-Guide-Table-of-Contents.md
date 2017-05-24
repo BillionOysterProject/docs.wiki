@@ -11,7 +11,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 * **Data**
     - [Data How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Data-How-To-Guide)
     - View your own expedition data
-    - Search for expedition data
+    - [Search for expedition data](https://github.com/BillionOysterProject/docs/wiki/Search-for-expedition-data)
     - [Compare expedition data](https://github.com/BillionOysterProject/docs/wiki/Compare-expedition-data)
     - [Download data and work with it in a spreadsheet application](https://github.com/BillionOysterProject/docs/wiki/Download-data-and-work-with-it-in-a-spreadsheet-application)
 * **Events**
