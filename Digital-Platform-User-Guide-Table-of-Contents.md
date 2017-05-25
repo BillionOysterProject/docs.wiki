@@ -10,6 +10,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
     - Create a lesson
     - Fork a lesson (copy and modify)
     - Give feedback and log teaching a lesson
+    - Use and edit the Glossary
 * **Data**
     - [Data How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Data-How-To-Guide)
     - [View your own expedition data](https://github.com/BillionOysterProject/docs/wiki/View-your-own-expedition-data)
