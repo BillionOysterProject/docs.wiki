@@ -1,6 +1,13 @@
-You can sign up for the BOP Digital Platform as either a Team Member (students), or a Team Lead (for teachers and scientists) .  This page will show you how to sign up for both.  
+You can sign up for the BOP Digital Platform as either a Team Member (students), or a Team Lead (for teachers and scientists).  This page will show you how to sign up for both.  
 
-### Sign Up for the BOP Digital Platform as a Team Member
+### Sign Up for the BOP Digital Platform as a Team Member (Students)
+1. Most team members will receive an email invite to join the platform that looks like this:
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/b82aa6979c5541e57f85df6056b570eab412dc88/Screenshot%202017-05-30%2017.18.14.png)
+2. Click the "Join the team" link in the email to go to the "Claim your account" page.
+
+3. 
+
+**If you did not receive an email to join the BOP Digital Platform, follow these steps:**
 1. Go to [platform.bop.nyc](platform.bop.nyc) and click "Sign up" in the upper righthand corner.
 2. Fill out your information on the sign up form.  Make sure to select "Team Member" if you are a student.
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/5831293fad72be032901097c5fc76712af7fc2c4/images/sign-up.png)
