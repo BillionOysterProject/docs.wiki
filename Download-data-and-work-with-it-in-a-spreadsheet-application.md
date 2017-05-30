@@ -1,5 +1,7 @@
 The BOP Digital Platform will display _some_ but not _all_ of the data you might want to look at on the platform itself.  To view all of the data, you'll need to download it and work with it in a spreadsheet application like Excel.  After you've followed the steps in "[Compare expedition data](https://github.com/BillionOysterProject/docs/wiki/Compare-expedition-data)," this guide will walk you through downloading the data and working with it in Excel.
 
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 * After selecting which data you want to view on the "Data" page, click the "Download results" button on the right to download the data as a .csv file.
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/bc7da410c9d386b016fd8d54e2ccdba844b991e2/Screenshot%202017-05-24%2014.34.50.png)
