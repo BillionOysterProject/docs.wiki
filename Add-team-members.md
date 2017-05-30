@@ -1,3 +1,5 @@
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 1. On your team page, you have two options for adding members to your team.  You can add members individually using the "Add members" button, or you can bulk add members from a spreadsheet using the "Import members" button.
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/b24aba1e22cbcfa45aec7bd9a18d641ca431fb2d/images/add-import-members-start.png)
