@@ -1,3 +1,5 @@
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 1. In the left side menu, click on "Restoration" and then "Dashboard."
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/ff2a81eb62ad00782dca6bbc05db891fcc3d869f/images/dashboard-menu.png)
