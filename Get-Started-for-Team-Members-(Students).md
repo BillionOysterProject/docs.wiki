@@ -45,3 +45,5 @@ The Team Lead for your organization (generally your teacher) will assign you one
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/00a369b15e01b3c718bd97b52a9d8c4f9d05a016/Screenshot%202017-05-30%2012.44.02.png) 
 
 > Note: The BOP Digital Platform does not have an autosave function so make sure to hit SAVE often!   
+
+5.  When you're finished, click "Submit protocols" at the top of the page.  This will send your data to your Team Lead for review.
