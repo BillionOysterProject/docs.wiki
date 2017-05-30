@@ -3,7 +3,8 @@ You can sign up for the BOP Digital Platform as either a Team Member (students),
 ### Sign Up for the BOP Digital Platform as a Team Member (Students)
 1. Most team members will receive an email invite to join the platform that looks like this:
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/b82aa6979c5541e57f85df6056b570eab412dc88/Screenshot%202017-05-30%2017.18.14.png)
-2. Click the "Join the team" link in the email to go to the "Claim your account" page.
+2. Click the "Join the team" link in the email to go to the "Claim your account" page.  Change your username if you'd like, create a password, and click "Claim."
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/b82aa6979c5541e57f85df6056b570eab412dc88/Screenshot%202017-05-30%2012.35.49.png)
 
 3. 
 
