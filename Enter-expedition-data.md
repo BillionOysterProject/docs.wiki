@@ -12,7 +12,7 @@
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/a29dbf0add10a72478bd016e7b826c1c0c0b7c03/Screenshot%202017-05-30%2012.42.50.png)
 
-4. When you click on a protocol, you'll be taken to the data entry screen for that protocol, but you can switch between protocols by clicking on each protocol's tab at the top.
+4. When you click on a protocol, you'll be taken to the data entry screen for that protocol, but you can switch between protocols by clicking on each protocol's tab at the top.  Follow the instructions on the screen to complete each field.
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/00a369b15e01b3c718bd97b52a9d8c4f9d05a016/Screenshot%202017-05-30%2012.44.02.png) 
 
