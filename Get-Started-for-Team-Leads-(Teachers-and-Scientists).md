@@ -5,6 +5,8 @@ Follow the guide on this page to get ready to launch an expedition!  You'll need
 3. Create your team (or teams).
 4. Add Team Members (for teachers and groups).
 
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 ### Sign Up for the BOP Digital Platform as a Team Lead
 1. Go to [platform.bop.nyc](platform.bop.nyc) and click "Sign up" in the upper righthand corner.
 2. Fill out your information on the sign up form.  Make sure to select "Team Lead" if you are a teacher or citizen scientist.
