@@ -1,3 +1,5 @@
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 On an expedition, a class or citizen scientist conducts five protocols at their Oyster Restoration Station and enters their data into the BOP Digital Platform.  This page will show you how to create an expedition.
 
 >Before you can launch an expedition, you'll need to have finished the steps on the [Get Started for Team Leads](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Leads-(Teachers-and-Scientists)) page.
