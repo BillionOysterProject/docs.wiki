@@ -4,7 +4,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 
 ### Help Topics
 * **Curriculum**
-    - [Curriculum How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Curriculum-How-To-Guide)
+    - (draft)[Curriculum How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Curriculum-How-To-Guide)
     - View and search for units and lessons
     - Save a lesson to My Library
     - Create a lesson
@@ -13,7 +13,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
     - Use and edit the Glossary
 * **Data**
     - [Data How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Data-How-To-Guide)
-    - BLOCKED BY BUG[View your own expedition data](https://github.com/BillionOysterProject/docs/wiki/View-your-own-expedition-data)
+    - (draft)[View your own expedition data](https://github.com/BillionOysterProject/docs/wiki/View-your-own-expedition-data)
     - [Search for expedition data](https://github.com/BillionOysterProject/docs/wiki/Search-for-expedition-data)
     - [Compare expedition data](https://github.com/BillionOysterProject/docs/wiki/Compare-expedition-data)
     - [Download data and work with it in a spreadsheet application](https://github.com/BillionOysterProject/docs/wiki/Download-data-and-work-with-it-in-a-spreadsheet-application)
