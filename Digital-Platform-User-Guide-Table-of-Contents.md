@@ -1,5 +1,5 @@
 We're so excited you've joined us on the Billion Oyster Project Digital Platform!  
-* **If you're a **teacher or citizen scientist**- [Get Started for Team Leads (Teachers and Scientists)](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Leads-(Teachers-and-Scientists)) will walk you through all the steps to get you ready to launch an expedition.  Once those steps are complete, check out the [Expeditions How To Guide](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide-(Team-Leads)) to learn how to create and conduct an expedition.  
+* **If you're a teacher or citizen scientist**- [Get Started for Team Leads (Teachers and Scientists)](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Leads-(Teachers-and-Scientists)) will walk you through all the steps to get you ready to launch an expedition.  Once those steps are complete, check out the [Expeditions How To Guide](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide-(Team-Leads)) to learn how to create and conduct an expedition.  
 * **If you're a student**- [Get Started for Team Members (Students)](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Members-(Students)) will show you how to sign up and enter data from the five protocols. 
 
 ### Help Topics
