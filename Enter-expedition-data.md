@@ -1,4 +1,4 @@
-The Team Lead for your organization (generally your teacher) will assign you one or more oyster monitoring protocols to complete during your ORS expedition.  Here's how to start working on them:
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
 
 1. Go to [platform.bop.nyc](platform.bop.nyc).  In the left sidebar, click on "Restoration" and then "My Expeditions."
 
