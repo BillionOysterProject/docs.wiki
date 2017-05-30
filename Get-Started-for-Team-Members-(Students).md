@@ -25,7 +25,7 @@ Team members are generally students who enter ORS data into the BOP Digital Plat
 
 ***
 
-### Entering expedition data
+### Enter expedition data
 The Team Lead for your organization (generally your teacher) will assign you one or more oyster monitoring protocols to complete during your ORS expedition.  Here's how to start working on them:
 
 1. Go to [platform.bop.nyc](platform.bop.nyc).  In the left sidebar, click on "Restoration" and then "My Expeditions."
