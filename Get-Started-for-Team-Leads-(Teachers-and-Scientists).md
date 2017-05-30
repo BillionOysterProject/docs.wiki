@@ -1,4 +1,4 @@
-Follow the guide on this page to get ready to launch an expedition!  You'll need to complete all the steps below before you can enter data you've collected at your Oyster Restoration Station.
+Follow the guide on this page to get ready to launch an expedition!  You'll need to complete all the steps below before you can enter data you've collected at your Oyster Restoration Station.  (Once you're finished, the "[Expeditions How To Guide (Team Leads)](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide-(Team-Leads))" will walk you through creating and conducting an expedition.)
 
 1. Sign up for the [BOP Digital Platform](platform.bop.nyc) as a Team Lead if you are a teacher or citizen scientist.  
 2. Register your Oyster Restoration Station.
@@ -76,5 +76,5 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/9e09425a7d95c06bbc7747d8cbe76b289b147e1f/csv-sample.png)
 
-HOORAY!  You're all set!  Now you can head on over to the [Expeditions](https://github.com/BillionOysterProject/docs/wiki/Expeditions) page to start collecting data, check out our [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum) page to prepare for your oyster monitoring expedition, or sign up for an [Event](https://platform.bop.nyc/events) to learn more about restoration education!
+HOORAY!  You're all set!  Now you can head on over to the [Expeditions How To Guide (Team Leads)](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide-(Team-Leads)) page to start collecting data, check out our [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum) page to prepare for your oyster monitoring expedition, or sign up for an [Event](https://platform.bop.nyc/events) to learn more about restoration education!
 
