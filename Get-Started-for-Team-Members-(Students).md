@@ -1,4 +1,8 @@
-Team members are generally students who enter ORS data into the BOP Digital Platform.  
+Team members are generally students who enter ORS data into the BOP Digital Platform.  This guide will walk you through:
+* Sign up
+* Entering expedition data
+
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
 
 ### Sign Up for the BOP Digital Platform as a Team Member (Students)
 1. Most team members will receive an email invite to join the platform that looks like this:
