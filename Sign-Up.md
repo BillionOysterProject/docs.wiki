@@ -6,7 +6,7 @@ You can sign up for the BOP Digital Platform as either a Team Member (students),
 2. Click the "Join the team" link in the email to go to the "Claim your account" page.  Change your username if you'd like, create a password, and click "Claim."
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/b82aa6979c5541e57f85df6056b570eab412dc88/Screenshot%202017-05-30%2012.35.49.png)
 
-3. Congratulations, you've signed up!  You can now fill out your profile or check out our [Get Started for Team Members](https://github.com/BillionOysterProject/docs/wiki/Get-Started-for-Team-Members-(Students)) guide to prepare for an expedition!
+3. Congratulations, you've signed up!  You can now fill out your profile or check out our [Expeditions How To Guide](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide) to prepare for an expedition!
 
 **If you did not receive an email to join the BOP Digital Platform, follow these steps:**
 1. Go to [platform.bop.nyc](platform.bop.nyc) and click "Sign up" in the upper righthand corner.
