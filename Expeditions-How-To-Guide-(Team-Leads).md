@@ -33,11 +33,17 @@ On an expedition, a class or citizen scientist conducts five protocols at their 
 
 5. After you have assigned at least one team member to each protocol, click "Launch." This will automatically send email invitations to the selected team members with a link to their assigned protocol.
 
-6. You can come back to your expedition to edit it by going to Restoration>My Expeditions and clicking on the name of your expedition.  This will take you to your expedition's page, which will allow you to make notes, review which team members are assigned to which protocols, and see which protocols are complete:
+###Enter expedition data
+
+1. You can come back to your expedition to edit it by going to Restoration>My Expeditions and clicking on the name of your expedition.  This will take you to your expedition's page, which will allow you to make notes, review which team members are assigned to which protocols, and see which protocols are complete:
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/7b2645877e9924b7ae837edbfaf995b500918bd2/Screenshot%202017-05-30%2018.15.31.png)
 
-7. When all of your team members have submitted their protocols for review and you've checked them for accuracy, you're ready to submit!
+2. When you click on a protocol, you'll be taken to the data entry screen for that protocol.  You can switch between protocols by clicking on each protocol's tab at the top.  Follow the instructions on the screen to complete each field.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/00a369b15e01b3c718bd97b52a9d8c4f9d05a016/Screenshot%202017-05-30%2012.44.02.png)
+
+3. When all of your team members have submitted their protocols for review and you've checked them for accuracy, you can publish your expedition!
 
 ### Notes for Team Leads on Conducting Expeditions
 * Expeditions are broken into five protocols of data collection- each protocol has its own data entry form. 
