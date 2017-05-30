@@ -33,7 +33,7 @@ On an expedition, a class or citizen scientist conducts five protocols at their 
 
 5. After you have assigned at least one team member to each protocol, click "Launch." This will automatically send email invitations to the selected team members with a link to their assigned protocol.
 
-###Enter expedition data
+### Enter expedition data
 
 1. You can come back to your expedition to edit it by going to Restoration>My Expeditions and clicking on the name of your expedition.  This will take you to your expedition's page, which will allow you to make notes, review which team members are assigned to which protocols, and see which protocols are complete:
 
