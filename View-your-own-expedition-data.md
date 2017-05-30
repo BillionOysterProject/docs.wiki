@@ -1,3 +1,6 @@
+BLOCKED UNTIL FILTER BY TEAM BUG IS FIXED
+
+
 * Go to [platform.bop.nyc](platform.bop.nyc) and sign in.  Move your mouse over to the left sidebar and click on "Restoration" followed by "Data":
 
 
