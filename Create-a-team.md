@@ -1,3 +1,5 @@
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 1. In the left side menu, click on "People" and then "Teams."
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/4bd6403e4aa3a75ef751a97a78a10032f1a96354/people-teams.png)
