@@ -46,4 +46,4 @@ The Team Lead for your organization (generally your teacher) will assign you one
 
 > Note: The BOP Digital Platform does not have an autosave function so make sure to hit SAVE often!   
 
-5.  When you're finished, click "Submit protocols" at the top of the page.  This will send your data to your Team Lead for review.
+5.  When you're finished, click "Submit Protocols" at the top of the page.  This will send your data to your Team Lead for review.
