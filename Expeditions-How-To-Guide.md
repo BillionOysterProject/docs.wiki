@@ -33,7 +33,7 @@ On an expedition, a class or citizen scientist conducts five protocols at their 
 
 5. After you have assigned at least one team member to each protocol, click "Launch." This will automatically send email invitations to the selected team members with a link to their assigned protocol.
 
-### Conducting Expeditions
+### Notes for Team Leads on Conducting Expeditions
 * Expeditions are broken into five protocols of data collection- each protocol has its own data entry form. 
 * The system is designed for team members to do the work of entering field data into their assigned protocol forms. Team leads can also assign themselves to one or more protocols in order to supervise data entry in real time. 
 * If two or more team members are assigned to the same protocol and enter data at the same time, they will overwrite each other. To avoid this team leads may consider inviting only one team member per protocol to function as the “scribe.” 
