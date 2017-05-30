@@ -1,5 +1,7 @@
 BOP students and scientists use data from the BOP Digital Platform to conduct original research in NY Harbor!  This guide will walk you through viewing your own data, comparing data from multiple expeditions, exporting the data to a spreadsheet application like Excel, and working with the data in Excel.
 
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 ### Compare expedition data
 * Go to [platform.bop.nyc](platform.bop.nyc) and sign in.  Move your mouse over to the left sidebar and click on "Restoration" followed by "Data":
 
