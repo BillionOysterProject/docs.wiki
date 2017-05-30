@@ -4,7 +4,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 
 ### Help Topics
 * **Curriculum**
-    - (draft) [Curriculum How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Curriculum-How-To-Guide)
+    - Curriculum How-To Guide
     - View and search for units and lessons
     - Save a lesson to My Library
     - Create a lesson
