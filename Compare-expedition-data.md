@@ -1,3 +1,5 @@
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 * Go to [platform.bop.nyc](platform.bop.nyc) and sign in.  Move your mouse over to the left sidebar and click on "Restoration" followed by "Data":
 
 
