@@ -40,7 +40,8 @@ _On hex color codes: When you select a color, you'll see a "#" symbol followed b
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/ce8ed484f65727d3af7b670f4fa6e61868f33578/Screenshot%202017-06-22%2014.06.29.png)
 
-6. **Title.**  Following the directions under "Title," enter your title's name in the text box.  _(To make our demo poster, we took the scientific study that lead to the creation of our Oyster Restoration Station design and reworded and edited it to be more student-friendly.  The title of the original study, ["Development of a Protocol to Assess the Relative Habitat Values of Urban Shorelines in New York-New Jersey Harbor"](http://www.harborestuary.org/pdf/HabitatPages/ShorelinesShallows/UrbanShorelines-2015ShorelineReport.pdf), is what we're using here.  Several of the scientists who did this study are still involved with BOP- let us know if you want to reach out to them!)_
+6. **Title.**  Following the directions under "Title," enter your title's name in the text box.  
+_(To make our demo poster for this guide, we took the scientific study that lead to the creation of our Oyster Restoration Station design and reworded and edited it to be more student-friendly.  The title of the original study, ["Development of a Protocol to Assess the Relative Habitat Values of Urban Shorelines in New York-New Jersey Harbor"](http://www.harborestuary.org/pdf/HabitatPages/ShorelinesShallows/UrbanShorelines-2015ShorelineReport.pdf), is what we're using here.  Several of the scientists who did this study are still involved with BOP- let us know if you want to reach out to them!)_
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/ce8ed484f65727d3af7b670f4fa6e61868f33578/Screenshot%202017-06-22%2014.06.46.png)
 
