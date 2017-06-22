@@ -60,7 +60,7 @@ We know this can be tricky, so here are some examples and resources to help get 
 
 * Book citation. (Get more help here.)
 
-Author last name, Author's first initial(s). (Year). Title. Location of publishing company: Name of publishing company.
+    Author last name, Author's first initial(s). (Year). Title. Location of publishing company: Name of publishing company.
 
 Example:
 Bertness, M.D. (1999). The Ecology of Atlantic Shorelines. Sunderland, MA: Sinauer Associates.
