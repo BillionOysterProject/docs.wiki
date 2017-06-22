@@ -6,11 +6,13 @@ Share your original research by creating a poster on the BOP Digital Platform!  
 
 Teachers/team leaders can also review students/team members's posters before they're published.
 
->Important: The Platform does not have an autosave feature, so you _must_ hit "Save" manually or you'll risk losing your work!
+
 
 > To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
 
 ### Create a poster
+>Important: The Platform does not have an autosave feature, so you _must_ hit "Save draft" manually or you'll risk losing your work!
+
 1. Go to platform.bop.nyc and sign in.  In the left sidebar, click on "Research" and then "My Posters."
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/ae41db2f5fac551c0ff5b143a640640651213777/start%20research%20posters.png)
@@ -83,3 +85,25 @@ We know this can be tricky, so here are some examples and resources to help get 
     Black, S. (2015, April 17). Restoration Station! Retrieved from https://www.billionoysterproject.org/restoration-station/
 
 * Want to cite a website with no author or date listed?  Consult the [APA's page on citing websites](http://blog.apastyle.org/files/how-to-cite-something-you-found-on-a-website-in-apa-style-table-1.pdf).
+
+9. **Acknowledgements.** This is the place to shout out all the people who helped you with your work!
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/ce8ed484f65727d3af7b670f4fa6e61868f33578/Screenshot%202017-06-22%2014.08.27.png)
+
+10. **Other.** Is there another section you want to add to your poster?  Give it a title and enter in text or images in the text box.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/bef567568ef687ad128fae937639aefbd25a9d18/Screenshot%202017-06-22%2018.34.57.png)
+
+11. As you work, click "Save draft" frequently.  When you're ready to publish, click "Publish" at the bottom- this will make your poster visible to everyone on the BOP Digital Platform.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/11405e265be98019001d08db63baae421c662965/publish%20poster.png)
+
+12. A window will pop up to confirm your poster has been published!  Note: you'll need to unpublish your poster in order to edit it.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/11405e265be98019001d08db63baae421c662965/Screenshot%202017-06-22%2018.36.47.png)
+
+13. At the top of your published poster, you have options to unpublish and edit, download, or share your poster on social media.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/11405e265be98019001d08db63baae421c662965/Screenshot%202017-06-22%2018.37.16.png)
+
+Congratulations on your research poster!
