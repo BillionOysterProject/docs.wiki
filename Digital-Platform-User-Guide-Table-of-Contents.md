@@ -28,6 +28,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
     - Find other ORS
 * **Profile**
 * **Research**
+    - [Research How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Research-How-To-Guide)
     - Create a poster
     - View and search for posters
 * [Sign up](https://github.com/BillionOysterProject/docs/wiki/Sign-Up)
