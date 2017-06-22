@@ -2,11 +2,9 @@ Share your original research by creating a poster on the BOP Digital Platform!  
 * Create posters
 * View and favorite other users' posters
 * Download posters as a .png file
-* Share posters on social media (feature coming soon!)  
+* Share posters via email or on social media  
 
 Teachers/team leaders can also review students/team members's posters before they're published.
-
-
 
 > To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
 
@@ -94,7 +92,7 @@ We know this can be tricky, so here are some examples and resources to help get 
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/bef567568ef687ad128fae937639aefbd25a9d18/Screenshot%202017-06-22%2018.34.57.png)
 
-11. As you work, click "Save draft" frequently.  When you're ready to publish, click "Publish" at the bottom- this will make your poster visible to everyone on the BOP Digital Platform.
+11. As you work, click "Save draft" frequently.  When you're ready to publish, click "Publish poster" at the bottom- this will make your poster visible to everyone on the BOP Digital Platform.
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/11405e265be98019001d08db63baae421c662965/publish%20poster.png)
 
