@@ -12,3 +12,4 @@ Teachers/team leaders can also review students/team members's posters before the
 
 ### Create a poster
 1. Go to platform.bop.nyc and sign in.  In the left sidebar, click on "Research" and then "My Posters."
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/ae41db2f5fac551c0ff5b143a640640651213777/start%20research%20posters.png)
