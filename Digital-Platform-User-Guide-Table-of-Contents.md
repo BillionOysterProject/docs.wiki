@@ -29,7 +29,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
 * **Profile**
 * **Research**
     - [Research How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Research-How-To-Guide)
-    - Create a poster
+    - [Create a poster](https://github.com/BillionOysterProject/docs/wiki/Create-a-poster)
     - View and search for posters
 * [Sign up](https://github.com/BillionOysterProject/docs/wiki/Sign-Up)
 * **Teams**
