@@ -1,4 +1,10 @@
-Share your original research by creating a poster on the BOP Digital Platform!  The "Research" section allows you to create posters, view and favorite other users' posters, and download posters as a .png file.  (Soon, you'll also be able to share posters on social media- stay tuned!)  Teachers/team leaders can also review students/team members's posters before they're published.
+Share your original research by creating a poster on the BOP Digital Platform!  The "Research" section allows you to:
+* Create posters.
+* View and favorite other users' posters.
+* Download posters as a .png file.
+* Soon- you'll also be able to share posters on social media.  
+
+Teachers/team leaders can also review students/team members's posters before they're published.
 
 >Important: The Platform does not have an autosave feature, so you _must_ hit "Save" manually or you'll risk losing your work!
 
