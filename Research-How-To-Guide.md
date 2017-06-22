@@ -63,12 +63,15 @@ We know this can be tricky, so here are some examples and resources to help get 
     Author last name, Author's first initial(s). (Year). Title. Location of publishing company: Name of publishing company.
 
     Example:
+    
     Bertness, M.D. (1999). The Ecology of Atlantic Shorelines. Sunderland, MA: Sinauer Associates.
 
 * **Article citation.**  (Get more help [here](https://owl.english.purdue.edu/owl/resource/560/07/).)
+    
     Author last name, Author's first initial(s). (Year). Name of article. Name of scientific journal or magazine, volume number, pages.
 
     Example:
+    
     Chapman, M.G. (2006). Intertidal seawalls as habitats for molluscs. Journal of Molluscan Studies, 72, 247–257.
 
 * **Website citation- with author and date listed.** (Get more help [here](https://owl.english.purdue.edu/owl/resource/560/10/).)
@@ -76,6 +79,7 @@ We know this can be tricky, so here are some examples and resources to help get 
     Author last name, Author's first initial. (Year, Month Day). Retrieved from url
 
     Example:
+    
     Black, S. (2015, April 17). Restoration Station! Retrieved from https://www.billionoysterproject.org/restoration-station/
 
 * Want to cite a website with no author or date listed?  Consult the [APA's page on citing websites](http://blog.apastyle.org/files/how-to-cite-something-you-found-on-a-website-in-apa-style-table-1.pdf).
