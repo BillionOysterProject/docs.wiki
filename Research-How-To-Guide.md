@@ -46,9 +46,10 @@ _On hex color codes: When you select a color, you'll see a "#" symbol followed b
 
 _(Note: To make our demo poster for this guide, we took the scientific study that lead to the creation of our Oyster Restoration Station design and reworded and edited it to be more student-friendly.  The title of the original study, "[Development of a Protocol to Assess the Relative Habitat Values of Urban Shorelines in New York-New Jersey Harbor](http://www.harborestuary.org/pdf/HabitatPages/ShorelinesShallows/UrbanShorelines-2015ShorelineReport.pdf)," is what we're using here.  Several of the scientists who did this study are still involved with BOP- let us know if you want to reach out to them!  Much of the "translation" of this study came from text written by the BOP Curriculum Team for the unit NY Harbor Populations Investigation, for the lesson ["NY Harbor Populations Investigation Part 7 - Propose a NY Harbor Population Study."](https://platform.bop.nyc/lessons/58d160e7c6f0027a0e28b730))_
 
-7.  **Introduction.**  Following the directions under "Introduction," enter your project's introduction into the text box.
+7.  **Introduction, Materials & Methods, Results, and Discussion & Conclusion sections.**  Following the directions next to each section, type these sections of your research project into the text box provided.  You can use the text editing options at the top of the text box to format your text and insert images, tables, and links.
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/ce8ed484f65727d3af7b670f4fa6e61868f33578/Screenshot%202017-06-22%2014.07.15.png)
+
 _Note: If you'd like more formatting options than the text editor on the platform offers, you can copy and paste your text from another word processing application like Google Docs or MS Word.  Since the platform does not have an autosave feature, you may want to write all of your multi-paragraph sections in something like Google Docs first, and then copy and paste them into the platform.  If you'd like to keep the formatting you used, you can right click and select "Paste" to copy everything exactly.  This will also copy over any embedded links and images.  If you'd like the formatting to be the same as the BOP Digital Platform, right click and select "Paste and Match Style."  This will remove things like links, images, and formatting like font, font size, bullet points, etc._
 
-8. **
+8. 
