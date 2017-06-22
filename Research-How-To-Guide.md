@@ -60,19 +60,19 @@ We know this can be tricky, so here are some examples and resources to help get 
 
 * **Book citation.** (Get more help [here](https://owl.english.purdue.edu/owl/resource/560/08/).)
 
-    Author last name, Author's first initial(s). (Year). Title. Location of publishing company: Name of publishing company.
+    Author last name, Author's first initial(s). (Year). _Title._ Location of publishing company: Name of publishing company.
 
     Example:
     
-    Bertness, M.D. (1999). The Ecology of Atlantic Shorelines. Sunderland, MA: Sinauer Associates.
+    Bertness, M.D. (1999). _The Ecology of Atlantic Shorelines._ Sunderland, MA: Sinauer Associates.
 
 * **Article citation.**  (Get more help [here](https://owl.english.purdue.edu/owl/resource/560/07/).)
     
-    Author last name, Author's first initial(s). (Year). Name of article. Name of scientific journal or magazine, volume number, pages.
+    Author last name, Author's first initial(s). (Year). Name of article. _Name of scientific journal or magazine, volume number,_ pages.
 
     Example:
     
-    Chapman, M.G. (2006). Intertidal seawalls as habitats for molluscs. Journal of Molluscan Studies, 72, 247–257.
+    Chapman, M.G. (2006). Intertidal seawalls as habitats for molluscs. _Journal of Molluscan Studies, 72,_ 247–257.
 
 * **Website citation- with author and date listed.** (Get more help [here](https://owl.english.purdue.edu/owl/resource/560/10/).)
 
