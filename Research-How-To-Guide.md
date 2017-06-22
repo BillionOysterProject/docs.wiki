@@ -58,24 +58,24 @@ _Note: If you'd like more formatting options than the text editor on the platfor
 
 We know this can be tricky, so here are some examples and resources to help get you started.  (For more extensive information, consult this [PDF from Baker College](http://lgdata.s3-website-us-east-1.amazonaws.com/docs/718/1142320/APA_Examples__6th_Edition__Extended_WithCorrections.pdf), which explains how to cite almost anything you can find.)
 
-* Book citation. (Get more help here.)
+* **Book citation.** (Get more help [here](https://owl.english.purdue.edu/owl/resource/560/08/).)
 
     Author last name, Author's first initial(s). (Year). Title. Location of publishing company: Name of publishing company.
 
-Example:
-Bertness, M.D. (1999). The Ecology of Atlantic Shorelines. Sunderland, MA: Sinauer Associates.
+    Example:
+    Bertness, M.D. (1999). The Ecology of Atlantic Shorelines. Sunderland, MA: Sinauer Associates.
 
-* Article citation.  (Get more help here.)
-Author last name, Author's first initial(s). (Year). Name of article. Name of scientific journal or magazine, volume number, pages.
+* **Article citation.**  (Get more help [here](https://owl.english.purdue.edu/owl/resource/560/07/).)
+    Author last name, Author's first initial(s). (Year). Name of article. Name of scientific journal or magazine, volume number, pages.
 
-Example:
-Chapman, M.G. (2006). Intertidal seawalls as habitats for molluscs. Journal of Molluscan Studies, 72, 247–257.
+    Example:
+    Chapman, M.G. (2006). Intertidal seawalls as habitats for molluscs. Journal of Molluscan Studies, 72, 247–257.
 
+* **Website citation- with author and date listed.** (Get more help [here](https://owl.english.purdue.edu/owl/resource/560/10/).)
 
-* Website citation- with author and date listed. (Get more help here.)
-Author last name, Author's first initial. (Year, Month Day). Retrieved from url
+    Author last name, Author's first initial. (Year, Month Day). Retrieved from url
 
-Example:
-Black, S. (2015, April 17). Restoration Station! Retrieved from https://www.billionoysterproject.org/restoration-station/
+    Example:
+    Black, S. (2015, April 17). Restoration Station! Retrieved from https://www.billionoysterproject.org/restoration-station/
 
-* Want to cite a website with no author or date listed?  Consult the APA's page on citing websites.
+* Want to cite a website with no author or date listed?  Consult the [APA's page on citing websites](http://blog.apastyle.org/files/how-to-cite-something-you-found-on-a-website-in-apa-style-table-1.pdf).
