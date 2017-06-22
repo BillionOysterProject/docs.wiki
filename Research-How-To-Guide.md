@@ -52,4 +52,25 @@ _(Note: To make our demo poster for this guide, we took the scientific study tha
 
 _Note: If you'd like more formatting options than the text editor on the platform offers, you can copy and paste your text from another word processing application like Google Docs or MS Word.  Since the platform does not have an autosave feature, you may want to write all of your multi-paragraph sections in something like Google Docs first, and then copy and paste them into the platform.  If you'd like to keep the formatting you used, you can right click and select "Paste" to copy everything exactly.  This will also copy over any embedded links and images.  If you'd like the formatting to be the same as the BOP Digital Platform, right click and select "Paste and Match Style."  This will remove things like links, images, and formatting like font, font size, bullet points, etc._
 
-8. 
+8. **Literature Cited.** For this section, we ask that you cite your research using the American Psychological Association (APA) format.  We know this can be tricky, so here are some examples and resources to help get you started.  (For more extensive information, consult this [PDF from Baker College](http://lgdata.s3-website-us-east-1.amazonaws.com/docs/718/1142320/APA_Examples__6th_Edition__Extended_WithCorrections.pdf), which explains how to cite almost anything you can find.)
+
+* Book citation. (Get more help here.)
+Author last name, Author's first initial(s). (Year). Title. Location of publishing company: Name of publishing company.
+
+Example:
+Bertness, M.D. (1999). The Ecology of Atlantic Shorelines. Sunderland, MA: Sinauer Associates.
+
+Article citation.  (Get more help here.)
+Author last name, Author's first initial(s). (Year). Name of article. Name of scientific journal or magazine, volume number, pages.
+
+Example:
+Chapman, M.G. (2006). Intertidal seawalls as habitats for molluscs. Journal of Molluscan Studies, 72, 247–257.
+
+
+Website citation- with author and date listed. (Get more help here.)
+Author last name, Author's first initial. (Year, Month Day). Retrieved from url
+
+Example:
+Black, S. (2015, April 17). Restoration Station! Retrieved from https://www.billionoysterproject.org/restoration-station/
+
+Want to cite a website with no author or date listed?  Consult the APA's page on citing websites.
