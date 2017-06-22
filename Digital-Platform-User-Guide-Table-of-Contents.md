@@ -19,7 +19,7 @@ We're so excited you've joined us on the Billion Oyster Project Digital Platform
     - [Download data and work with it in a spreadsheet application](https://github.com/BillionOysterProject/docs/wiki/Download-data-and-work-with-it-in-a-spreadsheet-application)
 * **Events**
 * **Expeditions**
-    - [Expeditions How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide)
+    - [Expeditions How-To Guide](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide-(Team-Leads))
     - [Create an expedition](https://github.com/BillionOysterProject/docs/wiki/Create-an-expedition)
     - [Enter expedition data](https://github.com/BillionOysterProject/docs/wiki/Enter-expedition-data)
 * **Organizations**
