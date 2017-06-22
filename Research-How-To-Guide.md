@@ -25,7 +25,7 @@ Teachers/team leaders can also review students/team members's posters before the
 * Type in a hex color code- see note below the color selection screenshots!
 
 _Clicking on one of the circles:_
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/3a76015b33ad8b2dde552cfe19fad880b3f52453/Screenshot%202017-06-22%2012.10.42.png)
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/c3ac558092c706f5cd53f96a52104cf7261a96d0/select%20color%20and%20hex%20codes.png)
 
 _Clicking on the text box to pull up all of the colors:_
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/88a2e9a5b2a31aeae36d16ab5567a2cd4da53206/all%20the%20colors.png)
