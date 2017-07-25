@@ -1,5 +1,7 @@
 Follow the guide on this page to get ready to launch an expedition!  You'll need to complete all the steps below before you can enter data you've collected at your Oyster Restoration Station.  (Once you're finished, the "[Expeditions How To Guide (Team Leads)](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide-(Team-Leads))" will walk you through creating and conducting an expedition.)
 
+Here's what's covered on this page:
+
 1. Sign up for the [BOP Digital Platform](platform.bop.nyc) as a Team Lead if you are a teacher or citizen scientist.  
 2. Register your Oyster Restoration Station.
 3. Create your team (or teams).
