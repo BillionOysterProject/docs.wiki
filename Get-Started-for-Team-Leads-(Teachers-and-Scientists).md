@@ -6,6 +6,7 @@ Here's what's covered on this page:
 2. Register your Oyster Restoration Station.
 3. Create your team (or teams).
 4. Add Team Members (for teachers and groups).
+5. Add additional Team Leads (optional).
 
 > To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
 
@@ -77,6 +78,8 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 6. Use your preferred spreadsheet application to create a list of team members in the format below, then save the file as a .csv file and upload it to the form.
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/9e09425a7d95c06bbc7747d8cbe76b289b147e1f/csv-sample.png)
+
+### Add Additional Team Leads
 
 HOORAY!  You're all set!  Now you can head on over to the [Expeditions How To Guide (Team Leads)](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide-(Team-Leads)) page to start collecting data, check out our [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum) page to prepare for your oyster monitoring expedition, or sign up for an [Event](https://platform.bop.nyc/events) to learn more about restoration education!
 
