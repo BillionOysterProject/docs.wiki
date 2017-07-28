@@ -79,6 +79,9 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/9e09425a7d95c06bbc7747d8cbe76b289b147e1f/csv-sample.png)
 
+
+***
+
 ### Add Additional Team Leads
 If you'd like to add other adults to your team (such as co-teachers or fellow community scientists) follow these steps:
 
