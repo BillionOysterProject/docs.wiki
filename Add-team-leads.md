@@ -1,5 +1,7 @@
 If you'd like to add other adults to your team (such as co-teachers or fellow community scientists) follow these steps:
 
+> To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
+
 1. On your team page, click on "Invite leads."
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/0dcd4402afa7753f28266ec6d592cd4f437357d0/invite%20leads.png)
