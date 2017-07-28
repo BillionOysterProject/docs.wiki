@@ -80,6 +80,19 @@ Note: If your organization isn't listed, click "(not listed?)" next to "Organiza
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/9e09425a7d95c06bbc7747d8cbe76b289b147e1f/csv-sample.png)
 
 ### Add Additional Team Leads
+If you'd like to add other adults to your team (such as co-teachers or fellow community scientists) follow these steps:
+
+1. On your team page, click on "Invite leads."
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/0dcd4402afa7753f28266ec6d592cd4f437357d0/invite%20leads.png)
+
+2. If the person already belongs to your organization (for example, if this person also teaches at your school), you can start typing their name in the search bar and it should pop up.  Select it, then click "Invite" at the bottom.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/0dcd4402afa7753f28266ec6d592cd4f437357d0/invite%20leads.png)
+
+3. If the person does not already belong to your organization (for example, if you'd like to invite a teacher from another school or a person who is totally new to the BOP Digital Platform), enter their first name, last name, and email address to send them an invite.  Click "Invite" at the bottom once you've entered their information.
+
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/0dcd4402afa7753f28266ec6d592cd4f437357d0/invite%20leads.png)
 
 HOORAY!  You're all set!  Now you can head on over to the [Expeditions How To Guide (Team Leads)](https://github.com/BillionOysterProject/docs/wiki/Expeditions-How-To-Guide-(Team-Leads)) page to start collecting data, check out our [Curriculum](https://github.com/BillionOysterProject/docs/wiki/Curriculum) page to prepare for your oyster monitoring expedition, or sign up for an [Event](https://platform.bop.nyc/events) to learn more about restoration education!
 
