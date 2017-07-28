@@ -8,7 +8,7 @@
 
 ![](https://raw.githubusercontent.com/BillionOysterProject/docs/5831293fad72be032901097c5fc76712af7fc2c4/images/dashboard-register-ors.png)
 
-3. Fill out all of the fields in the form, upload a photo of your ORS, and click "Register" at the bottom to complete your ORS registration.
+3. Fill out all of the fields in the form, including tag number, and click "Register" at the bottom to complete your ORS registration.
 
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/5831293fad72be032901097c5fc76712af7fc2c4/images/register-ors-form.png)
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/5831293fad72be032901097c5fc76712af7fc2c4/images/register-ors-photo.png)
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/83681d8672dbffed5d03670f5d7816a2d9869a36/Screenshot%202017-07-28%2019.29.24.png)
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/83681d8672dbffed5d03670f5d7816a2d9869a36/Screenshot%202017-07-28%2019.29.31.png)
