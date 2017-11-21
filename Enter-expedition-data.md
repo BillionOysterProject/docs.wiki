@@ -1,31 +1,39 @@
 > To display any of these screenshots in a larger size, right click and select "Open Image in New Tab."
 
-1. Go to [platform.bop.nyc](platform.bop.nyc).  In the left sidebar, click on "Restoration" and then "My Expeditions."
+> Important: The Platform does not have an autosave feature, so you _must_ hit "Save" manually or you'll risk losing your work!
 
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/00a369b15e01b3c718bd97b52a9d8c4f9d05a016/Screenshot%202017-05-30%2012.36.54.png)
+1.  To start entering monitoring data for your expedition, go to the "[My Expeditions](https://platform.bop.nyc/expeditions)" page (under Restoration > My Expeditions in the sidebar) and click on an expedition's name to open it:
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/681218c749fa49e7252415ba5773fc6d3cced6d8/get%20back%20to%20expedition.png)
 
-2. The My Expeditions page will show you all the expeditions you've participated in or that you're assigned to.  Click on the expedition's name to get started entering your data!
+2.  From there, you can click on any of the protocol names to go to the data entry forms for each protocol.  Here's what an expedition's page will look like for an expedition with all five protocols:
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/54cb278f2ab941c72e4765339a4fcbc2edcc77ea/protocols%205.png)
 
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/00a369b15e01b3c718bd97b52a9d8c4f9d05a016/Screenshot%202017-05-30%2012.42.29.png)
+    ...and here's what the page will look like for an expedition with just one protocol:
+    ![](https://raw.githubusercontent.com/BillionOysterProject/docs/54cb278f2ab941c72e4765339a4fcbc2edcc77ea/oyster%20measurements%20only.png)
 
-3. Once you're on that expedition's page, you can see which protocols have been assigned to you:
+3.  The screenshot below shows the data entry page for the Oyster Measurements protocol.  You can click on the tabs at the top of the page to switch between protocols.  Follow the instructions on the screen to complete each field:
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/54cb278f2ab941c72e4765339a4fcbc2edcc77ea/protocol%20view.png)
 
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/a29dbf0add10a72478bd016e7b826c1c0c0b7c03/Screenshot%202017-05-30%2012.42.50.png)
+4. When you finish entering in data for ALL of your assigned protocols, click "Submit protocols" at the top of the page to send them to your team lead for review.
+![](https://raw.githubusercontent.com/BillionOysterProject/docs/644701c86298b9d350e0197d53f3ba310fcd4594/submit%20protocols.png)
 
-4. When you click on a protocol, you'll be taken to the data entry screen for that protocol, but you can switch between protocols by clicking on each protocol's tab at the top.  Follow the instructions on the screen to complete each field.
+### Once team members submit their data...
+1. Their team lead receives an email notification that their data has been submitted. 
 
-![](https://raw.githubusercontent.com/BillionOysterProject/docs/00a369b15e01b3c718bd97b52a9d8c4f9d05a016/Screenshot%202017-05-30%2012.44.02.png) 
+2. The team lead reviews their team's data for accuracy, and either approves and publishes the data, or returns the protocols (if there are errors).
 
-> Note: The BOP Digital Platform does not have an autosave function so make sure to hit SAVE often!   
+3. If the team lead returns the protocols, they should include a note indicating what needs review.  The team member is then expected to make changes and resubmit. This process can continue indefinitely until the team lead approves and publishes the data.
 
-5.  When you're finished, click "Submit Protocols" at the top of the page.  This will send your data to your Team Lead for review.
+### Notes for Team Leads on Conducting Expeditions
+* You now can publish an expedition with fewer than five protocols!
 
-### Notes on entering expedition data
+* Expeditions are broken into up to five protocols of data collection- each protocol has its own data entry form.
 
-* Expeditions are broken into five protocols of data collection- each protocol has its own data entry form.  
+* The system is designed for team members to do the work of entering field data into their assigned protocol forms. Team leads can also assign themselves to one or more protocols in order to supervise data entry in real time.
 
 * If two or more team members are assigned to the same protocol and enter data at the same time, they will overwrite each other. (To avoid this team leads may consider inviting only one team member per protocol to function as the “scribe.”) 
 
-* Instructions for entering data into each protocol are found in the ORS field science manual and/or next to each field in the protocol.
+* Instructions for entering data into each protocol are found in the [Field Science Manual](https://drive.google.com/drive/folders/0Bzf_STNcTtRmM2VubzJaM1dWZEU?usp=sharing) and/or next to each field in the protocol.
 
 * Team members can submit data in the field at the end of the expedition, or return to the classroom to check data and submit at a later time. 
+
